@@ -4,10 +4,7 @@
 React 19 · Next.js 16 (App Router) · TypeScript · Prisma · Recharts · Tailwind CSS 4
 English + Arabic (full RTL) UI.
 
-> **Attribution:** This project was built by an AI assistant (Instinct) under the
-> direction of **Nada Gamal** — scope, product decisions, review and acceptance
-> are hers; the code was AI-assisted. It is a **portfolio demo**: seeded data
-> only, no real social accounts are connected and nothing posts anywhere.
+> This is a **portfolio demo**: seeded data only, no real social accounts are connected and nothing posts anywhere.
 
 ![Dashboard](docs/screenshots/01-dashboard.png)
 
